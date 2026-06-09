@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/alien.png">
+  <title>Lemonade Lab</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0d0d0d;
+      --surface: #1a1a1a;
+      --border: #2a2a2a;
+      --accent: #f5c542;
+      --text: #e8e8e8;
+      --muted: #888;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 2.5rem 2rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      color: var(--muted);
+      margin-top: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    main {
+      flex: 1;
+      padding: 2rem;
+      max-width: 1100px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .game-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem 1.2rem;
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.15s, transform 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .game-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .game-card .icon {
+      font-size: 2rem;
+    }
+
+    .game-card .name {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .game-card .desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .empty {
+      color: var(--muted);
+      font-size: 0.95rem;
+      padding: 2rem 0;
+    }
+
+    footer {
+      padding: 1.5rem 2rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lemonade Lab</h1>
+    <p>My personal game collection</p>
+  </header>
+
+  <main>
+    <p class="section-title">Games</p>
+
+    <div class="games-grid">
+      <a class="game-card" href="/2048/">
+        <span class="icon">🔢</span>
+        <span class="name">2048</span>
+        <span class="desc">Slide tiles and combine numbers to reach 2048</span>
+      </a>
+      <a class="game-card" href="/pokemon-dragon/">
+        <span class="icon">🐉</span>
+        <span class="name">Dragon Slayer</span>
+        <span class="desc">Defeat the dragon in this Pokémon-style battle game</span>
+      </a>
+      <a class="game-card" href="/tetris/">
+        <span class="icon">🟦</span>
+        <span class="name">Tetris</span>
+        <span class="desc">Stack falling blocks and clear lines</span>
+      </a>
+      <a class="game-card" href="/tictactoe/">
+        <span class="icon">⭕</span>
+        <span class="name">Tic Tac Toe</span>
+        <span class="desc">Classic X vs O — play against a friend or the computer</span>
+      </a>
+      <a class="game-card" href="/chat/">
+        <span class="icon">💬</span>
+        <span class="name">Chat Room</span>
+        <span class="desc">Open-channel terminal. Leave a message in the grid.</span>
+      </a>
+      <a class="game-card" href="/zombie-shooter/">
+        <span class="icon">🧟</span>
+        <span class="name">Dead Sector</span>
+        <span class="desc">Top-down zombie survival shooter — survive 5 rounds and beyond</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>Lemonade Lab &mdash; self-hosted</footer>
+
+</body>
+</html>

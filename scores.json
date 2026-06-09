@@ -1,0 +1,32 @@
+{
+  "2048": [
+    {
+      "name": "HOST",
+      "score": 1196,
+      "date": "05/06/2026"
+    }
+  ],
+  "tetris": [
+    {
+      "name": "AAA",
+      "score": 12000,
+      "date": "05/06/2026"
+    }
+  ],
+  "zombie-shooter": [
+    {
+      "name": "MC",
+      "score": 147200,
+      "date": "05/06/2026",
+      "round": 6,
+      "kills": 1472
+    },
+    {
+      "name": "SOLDIER",
+      "score": 4500,
+      "date": "05/06/2026",
+      "round": 3,
+      "kills": 42
+    }
+  ]
+}

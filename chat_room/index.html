@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COMM TERMINAL // LEMONADE LAB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Matrix rain background -->
+  <canvas id="rain"></canvas>
+
+  <!-- CRT overlay -->
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!-- Name prompt overlay -->
+  <div id="name-overlay" class="name-overlay hidden">
+    <div class="name-box">
+      <div class="boot-line">VAULT-TEC COMMUNICATIONS NETWORK</div>
+      <div class="boot-line dim">ROBCO INDUSTRIES UNIFIED OPERATING SYSTEM</div>
+      <div class="boot-line dim">COPYRIGHT 2075-2077 ROBCO INDUSTRIES</div>
+      <div class="boot-line">&nbsp;</div>
+      <div class="boot-line blink-line">&gt; ESTABLISHING UPLINK...</div>
+      <div class="boot-line">&gt; UPLINK ESTABLISHED</div>
+      <div class="boot-line">&nbsp;</div>
+      <div class="boot-line warn">&gt; UNIDENTIFIED TERMINAL DETECTED</div>
+      <div class="boot-line">&gt; IDENTIFICATION REQUIRED TO PROCEED</div>
+      <div class="boot-line">&nbsp;</div>
+      <div class="prompt-row">
+        <span class="prompt-label">&gt; ENTER DESIGNATION:&nbsp;</span>
+        <input id="name-input" class="name-input" maxlength="24" autocomplete="off" spellcheck="false" placeholder="ENTER NAME_">
+      </div>
+      <div class="boot-line dim">&nbsp;</div>
+      <div class="boot-line dim">[ PRESS ENTER TO AUTHENTICATE ]</div>
+    </div>
+  </div>
+
+  <!-- Main terminal -->
+  <div id="terminal" class="terminal hidden">
+
+    <header class="term-header">
+      <span class="header-left">&#9608; VAULT-TEC COMM SYS &nbsp; v2.4.7</span>
+      <span class="header-center blink-slow">[ ONLINE ]</span>
+      <span class="header-right" id="user-tag">USER: —</span>
+    </header>
+
+    <div id="messages" class="messages"></div>
+
+    <div id="status-bar"></div>
+
+    <div class="input-row">
+      <span class="prompt-sym">&gt;&gt;</span>
+      <input id="msg-input" class="msg-input" maxlength="500"
+             autocomplete="off" spellcheck="false" placeholder="ENTER MESSAGE_">
+      <button id="send-btn" class="send-btn">TRANSMIT</button>
+    </div>
+
+  </div>
+
+  <script src="chat.js"></script>
+</body>
+</html>
