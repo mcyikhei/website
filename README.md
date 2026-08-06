@@ -1,6 +1,6 @@
 # Lemonade Lab
 
-Link: [Lemonade Lba](mcyikhei.uk)
+Link: [Lemonade Lab](https://www.mcyikhei.uk)
 
 My personal website — built and self-hosted on an always-on Windows laptop, exposed to the internet via Cloudflare Tunnel.
 
